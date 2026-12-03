@@ -45,6 +45,7 @@ __pycache__/
 # LaTeX compilation artefacts
 *.aux
 *.log
+!minor_revision_validation/**/*.log
 *.out
 *.toc
 *.blg

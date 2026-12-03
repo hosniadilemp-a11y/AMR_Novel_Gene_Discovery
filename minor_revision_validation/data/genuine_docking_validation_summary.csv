@@ -1,0 +1,5 @@
+PDB_ID,Enzyme,Organism,Native_Ligand,Vina_Mode1_kcal,Mode1_RMSD_A,Best_Pose_Rank,Best_RMSD_A,Crystal_MMGBSA_dG,Redocked_MMGBSA_dG,Kanamycin_Vina_kcal,Kanamycin_MMGBSA_dG,Kanamycin_Top5_SD
+1V0C,AAC(6')-Ib,Enterobacteriaceae,Kanamycin C (KNC),-8.632,4.37,11,2.67,-31.36,-31.27,-8.108,-27.58,3.66
+1S3Z,AAC(6')-Iy,S. enterica,Ribostamycin (RIO),-7.255,5.14,13,3.93,-27.29,-23.35,-7.429,-29.43,4.21
+2BUE,AAC(6')-Ib,Enterobacteriaceae,Ribostamycin (RIO),-8.181,7.12,5,3.49,-40.18,-27.08,-8.358,-32.96,4.54
+4EVY,AAC(6')-Ig,A. haemolyticus,Tobramycin (TOY),-7.076,8.5,10,3.38,-11.21,-30.77,-7.111,-28.96,4.85

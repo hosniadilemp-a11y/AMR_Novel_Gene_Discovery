@@ -1,0 +1,24 @@
+
+ **********************************************************************
+ * TM-align (Version 20240303): protein and RNA structure alignment   *
+ * References: Y Zhang, J Skolnick. Nucl Acids Res 33, 2302-9 (2005)  *
+ *             S Gong, C Zhang, Y Zhang. Bioinformatics, bz282 (2019) *
+ * Please email comments and suggestions to yangzhanglab@umich.edu    *
+ **********************************************************************
+
+Name of Structure_1: /home/adel/Documents/02_Bioinformatics_AMR_Work/HighCPU_Pipelines_and_Simulations/AMR_Work/results/Step6_Structural_Genomics/esmfold_structures/KNGPFPPJ_00114.pdb (to be superimposed onto Structure_2)
+Name of Structure_2: /home/adel/Documents/02_Bioinformatics_AMR_Work/HighCPU_Pipelines_and_Simulations/AMR_Work/results/Step6_Structural_Genomics/target_structures/AF-A0A4P8YJE3-F1-model_v6.pdb
+Length of Structure_1: 399 residues
+Length of Structure_2: 399 residues
+
+Aligned length= 267, RMSD=   5.02, Seq_ID=n_identical/n_aligned= 0.494
+TM-score= 0.48536 (normalized by length of Structure_1: L=399, d0=7.21)
+TM-score= 0.48536 (normalized by length of Structure_2: L=399, d0=7.21)
+(You should use TM-score normalized by length of the reference structure)
+
+(":" denotes residue pairs of d < 5.0 Angstrom, "." denotes other aligned residues)
+-MALNLDSLGLSAKVTAEGISAPDYQTILSTLISYFQQIY-GSDAYLEPDSKDGQMVALMALAIHDANNMAITVYNCFSPATGYGAALTSNVKINGISRKGATNSTVDLLLTGTAGTTIINGSVKDSNNVIWRLPASVVVGVDGTVMVTATCSVSGAVAALAGTITEINTPTRGWVSVTNPAAATVGTPAET---DAELRIRQSQSVALPSLTPFEALDGAVSNVIGVTRHKLYENDTGSEDGNGLPP-----------------HSVAVIVDG-GDVTDIAQAIRGNKGQGTSTHGTTSVTVPDKY----GNPHVIKFSRSSDVPVYARIKLKVFTGYTSQIGQQIQQAISDYINSLMIGDSVLLSRIYSPANLGVVSGGNARYYDIQELTIGKSPGALSSSNIDIRYNESASCTPENIVITVES---------------------------------------------------------------------------------------------------------
+ .....::: :::::::::::::::.:::.:::.::..:. :..:::: ...:..:::::::::::::::::::::::::.:::::::::::::..:::::::::::::::::..:::::::::::...::::::::::::...::::::::::..:::::::::::::::::::.::::::::::::::..   ::::::::::: :: : ...:::.....    ...........                           ........  ....::::::::........   ..:....      ..::::..                                                                                                                                                                                                                    
+MALNLDTLG-LSATVTADGISAPDYQTVLSKITDYFRQIYGSDAYLEP-DSKDGQLVALVALAIHDANNTAVSVYNSFSPSTALTDALTKNVKINGIVRHGTTNSTVDVTLSGEVGTVITNGSVKDINGMVWNLPATVAIDTDGSATVTATCATSGAVAAMVGSVNLINTPTRGWISVTNHTAATVGSDAETDAELRRRQHQSVAI-PS-I-TPFEAVDGALA----NVAGVSRHKLY----------ENDTGRTDENGLPPHSISAIVEGGD-VEEIAQTIRGKKGQGVSTYGK---TTVQVPD--IYGNPHSISFSR-----------------------------------------------------------------------------------------------------------PSDVPVYVSLTLEPFTGYTTQIGEEIRQAVADYINSLAIGESVKLSRVYSPANLGVVSGGNARYYDINELLIGKSAGSVAAANIAIAYDESASCDTDNIKITVTS
+
+#Total CPU time is  0.16 seconds

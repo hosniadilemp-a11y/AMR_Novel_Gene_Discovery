@@ -1,0 +1,24 @@
+
+ **********************************************************************
+ * TM-align (Version 20240303): protein and RNA structure alignment   *
+ * References: Y Zhang, J Skolnick. Nucl Acids Res 33, 2302-9 (2005)  *
+ *             S Gong, C Zhang, Y Zhang. Bioinformatics, bz282 (2019) *
+ * Please email comments and suggestions to yangzhanglab@umich.edu    *
+ **********************************************************************
+
+Name of Structure_1: /home/adel/Documents/02_Bioinformatics_AMR_Work/HighCPU_Pipelines_and_Simulations/AMR_Work/results/Step6_Structural_Genomics/esmfold_structures/KNGPFPPJ_00112.pdb (to be superimposed onto Structure_2)
+Name of Structure_2: /home/adel/Documents/02_Bioinformatics_AMR_Work/HighCPU_Pipelines_and_Simulations/AMR_Work/results/Step6_Structural_Genomics/target_structures/AF-A0A1B8HKY4-F1-model_v6.pdb
+Length of Structure_1: 250 residues
+Length of Structure_2: 248 residues
+
+Aligned length= 243, RMSD=   2.17, Seq_ID=n_identical/n_aligned= 0.613
+TM-score= 0.89744 (normalized by length of Structure_1: L=250, d0=5.85)
+TM-score= 0.90429 (normalized by length of Structure_2: L=248, d0=5.83)
+(You should use TM-score normalized by length of the reference structure)
+
+(":" denotes residue pairs of d < 5.0 Angstrom, "." denotes other aligned residues)
+MPVFLS-----AQLGSKEQADVRLAGSVMSALRVSMPGIVQSFDPDTVTVVVQPAIKGYEPDSNGINQSTTLPLLVDVPVVFPRGGGCTLTFPVKAGDECLVVFADRCIDFWWQSGGIQEPVDDRMHDLSDAFCIVGPQSQARKISGINTSATQLRSDDGSTYFELNPDTRKIKIVAPGGLDVVAPLADFSEKVTIHGLLTWMGGMVGSVVSGVASKITGAVEFLGSVKANGKPIDDTHTHGGVQRGGSNTDGVN
+           ....::::::::::::::::::::::::::::::::::::::::::::::::: :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::.....:.
+------MISNDERVGRPEAPFLLLKENIMSGLFVALPCIIQSFDPDAVTVEVQPAIKWRVTEDG-TEKTVPLPLLVDVPVVFPRGGGATLTFPIAQGDECLVVFADRCIDYWWQSGGVQEAVDPRKHNLSDGFAFVGPQSQATKISNISTSAVQLRSDDGSTYFQLSPADQKIKIVAPGGFEVVAPKSEFSDQVVVNGLLTFLNGMAGSAKKGVAAVITGTVQFVGGLFSNGKDISDGHTHSGVRSGDDDSGGVN
+
+#Total CPU time is  0.05 seconds

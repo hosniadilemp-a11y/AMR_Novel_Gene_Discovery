@@ -1,0 +1,58 @@
+AutoDock Vina v1.2.5
+#################################################################
+# If you used AutoDock Vina in your work, please cite:          #
+#                                                               #
+# J. Eberhardt, D. Santos-Martins, A. F. Tillack, and S. Forli  #
+# AutoDock Vina 1.2.0: New Docking Methods, Expanded Force      #
+# Field, and Python Bindings, J. Chem. Inf. Model. (2021)       #
+# DOI 10.1021/acs.jcim.1c00203                                  #
+#                                                               #
+# O. Trott, A. J. Olson,                                        #
+# AutoDock Vina: improving the speed and accuracy of docking    #
+# with a new scoring function, efficient optimization and       #
+# multithreading, J. Comp. Chem. (2010)                         #
+# DOI 10.1002/jcc.21334                                         #
+#                                                               #
+# Please see https://github.com/ccsb-scripps/AutoDock-Vina for  #
+# more information.                                             #
+#################################################################
+
+Scoring function : vina
+Rigid receptor: /home/adel/Documents/02_Bioinformatics_AMR_Work/HighCPU_Pipelines_and_Simulations/AMR_Work/manuscript/Sarra_papers-main/Paper_1/Minor_revision/07_Figures_and_Data/raw_docking_validation/4EVY_bio_polarH.pdbqt
+Ligand: /home/adel/Documents/02_Bioinformatics_AMR_Work/HighCPU_Pipelines_and_Simulations/AMR_Work/manuscript/Sarra_papers-main/Paper_1/Minor_revision/07_Figures_and_Data/raw_docking_validation/4EVY_TOY_unbiased.pdbqt
+Grid center: X -4.801 Y 18.333 Z 2.335
+Grid size  : X 18 Y 18 Z 18
+Grid space : 0.375
+Exhaustiveness: 16
+CPU: 16
+Verbosity: 1
+
+Computing Vina grid ... done.
+Performing docking (random seed: 42) ... 
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+   1       -7.076          0          0
+   2       -7.027      3.406      6.607
+   3       -7.024      3.879      9.017
+   4       -6.926       1.93      2.979
+   5       -6.915      2.421      3.575
+   6        -6.87      3.509      6.091
+   7        -6.77      2.258      3.767
+   8       -6.713      2.569      7.784
+   9         -6.7      2.971      7.009
+  10       -6.672      2.153      8.296
+  11       -6.634       6.96      9.696
+  12       -6.634      3.657      8.508
+  13       -6.522      2.617        7.5
+  14       -6.503      4.341      9.275
+  15       -6.408      3.254      6.536
+  16       -6.359        3.4      6.199
+  17       -6.335      7.355      10.46
+  18       -6.271      3.418      6.462
+  19        -6.27      3.163      5.388
+  20       -6.245      7.654      11.03

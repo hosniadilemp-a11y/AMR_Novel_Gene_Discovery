@@ -1,0 +1,11 @@
+Target,PDB_ID,dG_bind,SD,Is_Cand
+"GNAT_KA27
+(Candidate)",AF-A0A3U7PQ76,-23.9,1.1,True
+"AAC(6')-Ib
+(PDB 1V0C)",1V0C,-27.58,3.66,False
+"AAC(6')-Iy
+(PDB 1S3Z)",1S3Z,-29.43,4.21,False
+"AAC(6')-Ig
+(PDB 4EVY)",4EVY,-28.96,4.85,False
+"Decoy Baseline
+(6-Compound Mean)",Decoys,-11.82,1.4,False

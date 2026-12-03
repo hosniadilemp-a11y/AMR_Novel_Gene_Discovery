@@ -1,0 +1,24 @@
+
+ **********************************************************************
+ * TM-align (Version 20240303): protein and RNA structure alignment   *
+ * References: Y Zhang, J Skolnick. Nucl Acids Res 33, 2302-9 (2005)  *
+ *             S Gong, C Zhang, Y Zhang. Bioinformatics, bz282 (2019) *
+ * Please email comments and suggestions to yangzhanglab@umich.edu    *
+ **********************************************************************
+
+Name of Structure_1: /home/adel/Documents/02_Bioinformatics_AMR_Work/HighCPU_Pipelines_and_Simulations/AMR_Work/results/Step6_Structural_Genomics/esmfold_structures/KNGPFPPJ_00091.pdb (to be superimposed onto Structure_2)
+Name of Structure_2: /home/adel/Documents/02_Bioinformatics_AMR_Work/HighCPU_Pipelines_and_Simulations/AMR_Work/results/Step6_Structural_Genomics/target_structures/AF-A0A9X4JKK9-F1-model_v6.pdb
+Length of Structure_1: 249 residues
+Length of Structure_2: 259 residues
+
+Aligned length= 150, RMSD=   4.82, Seq_ID=n_identical/n_aligned= 0.380
+TM-score= 0.45734 (normalized by length of Structure_1: L=249, d0=5.84)
+TM-score= 0.44170 (normalized by length of Structure_2: L=259, d0=5.95)
+(You should use TM-score normalized by length of the reference structure)
+
+(":" denotes residue pairs of d < 5.0 Angstrom, "." denotes other aligned residues)
+MA-------KPD--WEA--IESAYRAGVLSLRDIGEKY--GV---TEG-AIR--KRA---KKLGWVRSGGTQVCKN----------GTQKRKVRTSRKPAITGLTQKGT---QPKTEATPDTKPIRGMRTDP-----PTNPFQPGNQQALKH------------------------------------GGYARRLLLKDEVIEDAKALTLEDELFRLRANNLVAAENIGRWLVSLEDANGDQERKILMENISAAEKAMMRNTVRIESIVGTLATVGKIFADTAYRKAATDKVSLEADRLRRDAGIDDGNGERDLNDFYSDIQTDA---------------------------------
+         ..   .    ... .      ..  ..    ..   ... ..   ..    .::::...                  .........                 ..                       ...                                                ....::: : :::::::::::::::::::::::::::::::::::::::: ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::. .                                                          
+--MAKPDWEAI-ESA--YRAGV-L------SL--RD--IGDKYGVTEGAIR-KRAK-KFDWVRNSGTQ--------VRKNGTQSGTQKSKARTSE--------------KPASA------------------GRTQKSTQ------------PKAEHPPETKPIRGVRTNPPTNPFQTGNQHALKHGGYGRRMLL-S-DATTEDAQMLTLDDELFWLRAANLTAAENIGRWQAELELA-DDDKAKDLHSLISSAEKAMHRNTARIESLEFTKASIEHRLASTDKVSLEADRLRRDAGV-D-------------------------DGNGDRDLNDFYSDIQTDPESGSKELLDDTGSK
+
+#Total CPU time is  0.06 seconds
