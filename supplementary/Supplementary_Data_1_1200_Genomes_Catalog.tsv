@@ -1,5 +1,5 @@
 Catalog_Rank	Accession	Cohort_Tier	Organism	Sequence_Type	Phylogroup	Source_or_Role	FTP_or_SRA_Path
-1	SRR39314025 (QA5221)	Focal Clinical Query Isolate	Escherichia coli	ST354	F	Human Clinical (Wound) / Index Genome	https://www.ncbi.nlm.nih.gov/sra/SRR39314025
+1	SRR39314025 (QA5221)	Focal Clinical Query Isolate	Escherichia coli	ST354	F	Human Clinical (Urine) / Index Genome	https://www.ncbi.nlm.nih.gov/sra/SRR39314025
 2	GCA_012905885.1	ST354 Lineage Cohort (Local Clinical Peer)	Escherichia coli	ST354	F	ST354 Cohort Representative	ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/012/905/885/GCA_012905885.1_PDT000704979.1
 3	GCA_014690305.1	ST354 Lineage Cohort (Local Clinical Peer)	Escherichia coli	ST354	F	ST354 Cohort Representative	ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/690/305/GCA_014690305.1_PDT000840981.1
 4	GCA_014690645.1	ST354 Lineage Cohort (Local Clinical Peer)	Escherichia coli	ST354	F	ST354 Cohort Representative	ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/690/645/GCA_014690645.1_PDT000841122.1

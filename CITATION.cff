@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software or data, please cite the associated paper as below."
 type: software
 title: "AMR Novel Gene Discovery — Reproducibility Pipeline"
-doi: 10.5281/zenodo.21073430
+doi: 10.5281/zenodo.21073429
 abstract: >
   An integrated pangenome-to-structure computational pipeline for prioritizing
   divergent AMR and virulence candidates in clinical Escherichia coli isolates.
@@ -30,8 +30,8 @@ authors:
 repository-code: "https://github.com/hosniadilemp-a11y/AMR_Novel_Gene_Discovery"
 url: "https://github.com/hosniadilemp-a11y/AMR_Novel_Gene_Discovery"
 license: MIT
-version: "1.0.0"
-date-released: "2026"
+version: "1.1.0"
+date-released: "2026-12-21"
 keywords:
   - antimicrobial resistance
   - Escherichia coli
@@ -45,7 +45,7 @@ keywords:
 preferred-citation:
   type: article
   title: >
-    Structure-guided prioritization of divergent virulence and resistance candidates
+    Structure-guided prioritization of uncharacterized accessory virulence and resistance candidates
     in an open pangenome clinical Escherichia coli isolate
   authors:
     - family-names: Benmoumou-Hosni
@@ -54,6 +54,6 @@ preferred-citation:
       given-names: Atika
     - family-names: Haleche
       given-names: Ikram
-  journal: "Microbiology"
+  journal: "Archives of Microbiology"
   year: 2026
-  doi: "TBD — to be updated on publication"
+  doi: "10.5281/zenodo.21073429"

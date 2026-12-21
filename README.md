@@ -37,7 +37,7 @@
  (BioProject: **PRJNA1481519**) ![BioProject](https://img.shields.io/badge/BioProject-PRJNA1481519-green)
 
 [![Paper](https://img.shields.io/badge/Paper-Microbiology-blue)]()
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21073430.svg)](https://doi.org/10.5281/zenodo.21073430)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21073429.svg)](https://doi.org/10.5281/zenodo.21073429)
 [![Citation](https://img.shields.io/badge/Citation-CFF-blue)](CITATION.cff)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Conda](https://img.shields.io/badge/Conda-Environment-44A833.svg?logo=anaconda&logoColor=white)](environment/environment.yml)
@@ -178,12 +178,21 @@ AMR_Novel_Gene_Discovery/
 │   └── step7_vina_docking/            # AutoDock Vina log files per ligand
 │
 ├── supplementary/
+│   ├── Supplementary_Data_1_1200_Genomes_Catalog.tsv
 │   ├── Table_S1_Assembly_QC.tsv
 │   ├── Table_S2_ST354_Cohort_Accessions.tsv
 │   ├── Table_S6_Codon_Bias_Statistics.tsv
 │   ├── Table_S8_Foldseek_Alignments.tsv
 │   ├── Table_S11_PanGWAS_Results.tsv
 │   └── pan_gwas_association_results.csv
+│
+├── minor_revision_validation/
+│   ├── README.md                      # Minor revision audit & validation guide
+│   ├── foldseek_original_json/        # Archived Step 6 Foldseek JSON outputs
+│   ├── raw_structural_outputs/        # Verbatim local TM-align logs & domain PDBs
+│   ├── raw_docking_validation/        # Biological-assembly Vina logs & docked poses
+│   ├── data/                          # Machine-readable summary tables (CSV/TSV)
+│   └── scripts/                       # Minor revision validation & plotting scripts
 │
 └── docs/
     ├── installation.md
@@ -721,8 +730,8 @@ The supplementary materials PDF is compiled from `docs/supplementary_materials.t
 5. **IQ-TREE:** Ultrafast bootstraps (1000 replicates) with `-m GTR+F+I+G4`. Exact bootstrap values may differ across runs due to the stochastic nature of the algorithm; the topology is robust.
 
 6. **MD trajectories:** Large binary DCD trajectory files (typically 6–10 GB per 100-ns trajectory) are not stored in this repository due to GitHub file size limits. They are archived at:
-   - NCBI BioProject `PRJNA1481519` (to be deposited on publication)
-   - Zenodo DOI: `10.5281/zenodo.XXXXXXX` (to be created on publication)
+   - NCBI BioProject `PRJNA1481519` (SRA: `SRR39314025`, GenBank WGS: `JCACXV000000000`)
+   - Zenodo Concept DOI: `10.5281/zenodo.21073429` (resolves to the latest archived release, including `v1.1.0` minor-revision validation outputs)
 
 7. **IntegronFinder bug workaround:** The integron detection script includes a custom fix for an IntegronFinder database cross-contamination bug. See `docs/reproducibility_notes.md` for details.
 
@@ -736,12 +745,12 @@ If you use this pipeline or data in your research, please cite:
 
 ```bibtex
 @article{benmoumou2026amr,
-  title     = {Structure-guided prioritization of divergent virulence and resistance
+  title     = {Structure-guided prioritization of uncharacterized accessory virulence and resistance
                candidates in an open pangenome clinical {Escherichia coli} isolate},
   author    = {Benmoumou-Hosni, Sarra and Meklat, Atika and Haleche, Ikram},
-  journal   = {---},
+  journal   = {Archives of Microbiology},
   year      = {2026},
-  doi       = {TBD},
+  doi       = {10.5281/zenodo.21073429},
   url       = {https://github.com/hosniadilemp-a11y/AMR_Novel_Gene_Discovery}
 }
 ```
